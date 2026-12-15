@@ -78,7 +78,7 @@ The raw file overstated revenue by about **KES 98,000 (≈3.6%)**, mainly becaus
 
 **Note:** The data has selling prices only, so this analysis covers **revenue, not profit**.
 
-📁 [Full project README](./P2_SokoFresh_Analysis/README.md)
+📁 [Full project README](https://github.com/patty6339/Data-Analysis/blob/main/Excel%20Portfolios/P1_SokoFresh_Cleaning/Pat_P1_SokoFresh_Cleanining_updated.md)
 
 ---
 
