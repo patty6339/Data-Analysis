@@ -1,7 +1,7 @@
 # Excel for Data Analytics – Project Portfolio
 
 **Programme:** HerTech Pathway Programme – Learnly Africa, Excel for Data Analytics
-**Analyst:** [Your full name] · [LinkedIn / portfolio link]
+**Analyst:** Patrick Odhiambo | [LinkedIn](https://www.linkedin.com/in/patdevops/)
 **Tools:** Microsoft Excel (Power Query, Excel Tables, PivotTables, Power Pivot, charts, lookup and conditional functions)
 
 ---
@@ -56,7 +56,7 @@ All businesses, people and data are fictional.
 
 The raw file overstated revenue by about **KES 98,000 (≈3.6%)**, mainly because of duplicates and invalid entries.
 
-📁 [Full project README](./P1_SokoFresh_Cleaning/README.md)
+📁 [Full project README](./P1_SokoFresh_Cleaning/Pat_P1_SokoFresh_Cleanining_updated.md)
 
 ---
 
