@@ -1,7 +1,9 @@
 # Excel for Data Analytics – Project Portfolio
 
 **Programme:** HerTech Pathway Programme – Learnly Africa, Excel for Data Analytics
+
 **Analyst:** Patrick Odhiambo | [LinkedIn](https://www.linkedin.com/in/patdevops/)
+
 **Tools:** Microsoft Excel (Power Query, Excel Tables, PivotTables, Power Pivot, charts, lookup and conditional functions)
 
 ---
